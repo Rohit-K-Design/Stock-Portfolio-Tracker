@@ -46,14 +46,6 @@ A user should be able to:
 - Temporarily add searched and selected stock to compare.
 - Compare past share performance data for any publicly traded company.
 
-## API, Libraries, Resources
-- https://financialmodelingprep.com/ (Requires an account)
-- https://www.highcharts.com/ HighCharts is an open-source library for rendering responsive charts.
-- https://reactjs.org/
-- https://expressjs.com/
-- https://www.mongodb.com/
-- https://nodejs.org/en/
-
 ## The project is built using:
 * Javascript (Node)
 * React
@@ -71,7 +63,7 @@ The application is using Financial Modeling Prep API as a source of stock data: 
 | `npm start`        | `npm run seeds`      |
 |                    | `npm run server:dev` |
 
-To run this application locally, sign-up to get a free API key kere: https://financialmodelingprep.com/. Then inside ``` client/src/services ``` folder create a new file ```apikey.js```. Inside this file insert the line from bellow adding your API key where indicated:
+To run this application locally, sign-up to get a free API key kere: https://financialmodelingprep.com/. Then inside ``` src/services ``` folder create a new file ```apikey.js```. Inside this file insert the line from bellow adding your API key where indicated:
 
 ```
 
